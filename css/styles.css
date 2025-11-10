@@ -1,0 +1,117 @@
+/* === Fonts & Colors === */
+:root {
+  --clr-white: hsl(0, 0%, 100%);
+  --clr-stone-100: hsl(30, 54%, 90%);
+  --clr-stone-150: hsl(30, 18%, 87%);
+  --clr-stone-600: hsl(30, 10%, 34%);
+  --clr-stone-900: hsl(24, 5%, 18%);
+  --clr-brown-800: hsl(14, 45%, 36%);
+  --clr-rose-800: hsl(332, 51%, 32%);
+  --clr-rose-50: hsl(330, 100%, 98%);
+  --font-heading: 'Young Serif', serif;
+  --font-body: 'Outfit', sans-serif;
+}
+
+/* === Global === */
+body {
+  font-family: var(--font-body);
+  background-color: var(--clr-stone-100);
+  color: var(--clr-stone-600);
+  line-height: 1.6;
+  margin: 0;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+main.recipe {
+  background-color: var(--clr-white);
+  max-width: 740px;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+.sec-img {
+  padding: 2rem 2rem 0; /* بالا و طرفین فاصله بده، پایین صفر */
+}
+
+.recipe__image {
+  width: 100%;
+  border-radius: 0.75rem;  /* گوشه‌ها گرد */
+  display: block;
+}
+
+
+.recipe__content {
+  padding: 2rem;
+}
+
+.recipe__title {
+  font-family: var(--font-heading);
+  color: var(--clr-stone-900);
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.recipe__description {
+  margin-bottom: 2rem;
+}
+
+.recipe__prep {
+  background-color: var(--clr-rose-50);
+  padding: 1rem 1.5rem;
+  border-radius: 0.8rem;
+}
+
+.recipe__prep h2 {
+  color: var(--clr-rose-800);
+  font-size: 1.1rem;
+}
+
+ul, ol {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+ul li::marker {
+  color: var(--clr-brown-800);
+}
+
+ol li::marker {
+  color: var(--clr-brown-800);
+  font-weight: bold;
+}
+
+h2 {
+  font-family: var(--font-heading);
+  color: var(--clr-brown-800);
+  margin-top: 2rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+td {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--clr-stone-150);
+}
+
+td:last-child {
+  color: var(--clr-brown-800);
+  font-weight: 700;
+}
+
+
+.recipe__ingredients,
+.recipe__instructions {
+  border-bottom: 2px solid var(--clr-stone-150); /* کمی ضخیم‌تر */
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+ul.list1 li{
+   list-style-position: outside;
+  padding-left: 1.5em;
+}
